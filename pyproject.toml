@@ -1,0 +1,18 @@
+[project]
+name = "cs2vjs"
+version = "0.1.0"
+description = "Open source cs2 vjs_c compiler"
+authors = [
+    { name = "sysfab", email = "sysfab64@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.4.2",
+]
+
+[project.scripts]
+cs2vjs = "cs2vjs:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
